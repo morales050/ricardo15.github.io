@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Personas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Registro de Personas</h1>
+
+    <form id="form-persona">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="apellido" placeholder="Apellido" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <input type="text" id="telefono" placeholder="Teléfono">
+        <input type="text" id="direccion" placeholder="Dirección">
+
+        <div class="field">
+            <label>¿Crees que el buen amigo Hugo será el Décimo?</label>
+            <label><input type="radio" name="respuesta_si_no" value="Sí" checked> Sí</label>
+            <label><input type="radio" name="respuesta_si_no" value="No"> No</label>
+        </div>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <div id="mensaje"></div>
+
+    <h2>Respuestas Totales</h2>
+    <div id="totales">
+        <p>Sí: <span id="total-si">0</span></p>
+        <p>No: <span id="total-no">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
